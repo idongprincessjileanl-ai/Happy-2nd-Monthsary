@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy 2nd Monthsary, Rian</title>
+<meta name="claude:search" content="An elegant midnight-blue monthsary greeting for Rian. Open a surprise, then read a letter in an envelope, look at photo frames and play a song.">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Parisienne&family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1d2f6f;--sky:#8fb2f5;--mist:#e8f0ff;--paper:#fffdf8;--sun:#ffd66b;--rose:#ff8fab;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font-family:Quicksand,sans-serif;font-weight:500;color:var(--ink);background:radial-gradient(circle at 50% 40%,var(--mist),var(--sky)) fixed;overflow-x:hidden}
+section{display:none;min-height:100%;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:28px 18px;text-align:center}
+section.on{display:flex;animation:in .7s ease}
+@keyframes in{from{opacity:0;transform:scale(.94);filter:blur(8px)}}
+h1,h2{font-family:Gloock,serif;font-weight:400;font-size:clamp(2.2rem,10vw,4rem);line-height:1.1}
+.script{font-family:Parisienne,cursive;font-size:clamp(1.8rem,8vw,2.8rem)}
+button{font:700 1rem Quicksand,sans-serif;border:0;border-radius:99px;padding:13px 28px;background:var(--ink);color:#fff;cursor:pointer;box-shadow:0 6px 0 #0d1a45;transition:transform .15s}
+button:active{transform:translateY(5px);box-shadow:0 1px 0 #0d1a45}
+button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.alt{background:var(--paper);color:var(--ink)}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.cloud{width:min(230px,60vw);animation:bob 3s ease-in-out infinite;filter:drop-shadow(0 12px 14px #1d2f6f33)}
+@keyframes bob{50%{transform:translateY(-14px) rotate(2deg)}}
+.star{position:fixed;color:var(--sun);pointer-events:none;animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25;transform:scale(.6) rotate(40deg)}}
+.heart{position:fixed;bottom:-30px;color:var(--rose);pointer-events:none;animation:up 4s linear forwards}
+@keyframes up{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+.env{position:relative;width:min(340px,90vw);height:230px;margin-top:40px;cursor:pointer;background:#6f95e8;border-radius:10px;perspective:700px}
+.flap{position:absolute;inset:0 0 auto;height:130px;background:#5a80d8;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .6s;z-index:4}
+.front{position:absolute;inset:0;background:#7ea2ef;clip-path:polygon(0 25%,50% 70%,100% 25%,100% 100%,0 100%);z-index:3;border-radius:10px}
+.peek{position:absolute;inset:20px 24px;background:var(--paper);z-index:2;transition:transform .7s .5s}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .peek{transform:translateY(-90px)}
+.letter{background:var(--paper);max-width:520px;text-align:left;line-height:1.8;padding:30px 24px;border-radius:6px;box-shadow:0 18px 40px #1d2f6f40;display:none;animation:in .8s}
+.letter p{margin-bottom:14px}
+.wall{display:grid;grid-template-columns:repeat(2,minmax(0,150px));gap:20px}
+.pic{background:var(--paper);padding:9px 9px 34px;box-shadow:0 10px 22px #1d2f6f40;rotate:var(--r);transition:scale .25s;cursor:pointer}
+.pic:hover,.pic.big{scale:1.12;z-index:2}
+.pic div{aspect-ratio:1;background:linear-gradient(135deg,#cfdcfb,#a9c1f3);display:grid;place-items:center;font-size:2rem}
+.pic img{width:100%;height:100%;object-fit:cover}
+.on .pic{animation:deal .7s cubic-bezier(.2,1.4,.4,1) backwards;animation-delay:var(--d)}
+@keyframes deal{from{opacity:0;transform:translateY(60px) rotate(20deg)}}
+.disc{width:min(240px,65vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--paper) 0 4%,var(--rose) 5% 30%,transparent 31%),repeating-radial-gradient(circle,#14204a 0 3px,#25366f 4px 5px);box-shadow:0 18px 30px #1d2f6f55;animation:spin 4s linear infinite paused}
+.playing .disc{animation-play-state:running}
+@keyframes spin{to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{color-scheme:dark}
+body{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:#eef2ff;background:radial-gradient(circle at 50% 30%,#2b417f,#0c1433 75%) fixed}
+button{font:700 1.1rem 'Cormorant Garamond',serif;background:#eef2ff;color:#14204a;box-shadow:0 0 24px #9db8ff55}
+button:active{transform:scale(.96);box-shadow:none}
+.alt{background:transparent;color:#eef2ff;border:1px solid #d9c48f;box-shadow:none}
+.slot{width:110px;aspect-ratio:1;border:1px solid #d9c48f;border-radius:50%;display:grid;place-items:center;font:2.4rem Parisienne,cursive;color:#f1ddaa;outline:1px solid #d9c48f66;outline-offset:8px;animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 40px #f1ddaa66}}
+.star{width:3px;height:3px;border-radius:50%;background:#fff;font-size:0;box-shadow:0 0 8px 2px #cfdcff}
+.heart{width:6px;height:6px;border-radius:50%;background:#f1ddaa;font-size:0!important;box-shadow:0 0 12px 3px #f1ddaa88}
+.env{background:#263a75}.flap{background:#1c2c5e}.front{background:#31488c}
+.flap::after{content:'';position:absolute;left:calc(50% - 16px);top:88px;width:32px;height:32px;border-radius:50%;background:#d9c48f}
+.letter,.pic{color:#14204a}
+
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+.moon{position:fixed;top:6%;right:8%;width:90px;height:90px;border-radius:50%;z-index:-1;background:radial-gradient(circle at 65% 60%,#0000 0 8%,#b9b29c55 9% 13%,#0000 14%),radial-gradient(circle at 35% 35%,#fffbe8,#d8d2bb 70%,#a9a591);box-shadow:0 0 50px 14px #fff3c044}
+h1,h2{text-shadow:0 0 28px #b9ccff88}
+.env{filter:drop-shadow(0 24px 22px #0009)}
+.env .flap{background:linear-gradient(#e9dcc0,#cdbb95)}.env .front{background:linear-gradient(160deg,#efe3c8,#d6c4a0)}.env{background:#bda982}
+.env .flap::after{background:radial-gradient(circle at 35% 30%,#d4546a,#7c1628);box-shadow:0 3px 6px #0007;top:92px}
+.letter{background:repeating-linear-gradient(#fbf6ea 0 33px,#d9cdb2 34px);line-height:34px;font-style:normal;box-shadow:0 30px 50px #0008;rotate:-.6deg}
+.wall{position:relative;padding-top:22px;gap:34px 22px}
+.pic{position:relative;transform-origin:50% -14px;box-shadow:0 18px 24px #0009;background:linear-gradient(#fffef9,#ebe6da)}
+.on .pic{animation:deal .7s var(--d) backwards,sway 4s var(--d) ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(3deg)}}
+.pic::before{content:'';position:absolute;top:-22px;left:calc(50% - 7px);width:14px;height:36px;border-radius:3px;background:linear-gradient(90deg,#8a5a2b,#d9a566,#8a5a2b);box-shadow:0 3px 5px #0006}
+.pic div{background:linear-gradient(150deg,#31488c,#0c1433);color:#f1ddaa}
+.deck{position:relative;padding:22px;border-radius:18px;background:linear-gradient(135deg,#7a4a26,#3d2312);box-shadow:0 28px 40px #000a,inset 0 2px 1px #ffffff44}
+.disc{width:min(230px,60vw)}
+.arm{position:absolute;top:18px;right:18px;width:8px;height:150px;border-radius:8px;background:linear-gradient(90deg,#777,#fff,#888);transform-origin:top;rotate:-8deg;transition:rotate 1s;box-shadow:4px 6px 8px #0007}
+.playing .arm{rotate:28deg}
+#sky{position:relative;width:min(92vw,420px);height:340px;border:1px solid #d9c48f55;border-radius:20px;overflow:hidden;background:#0007}
+#sky button{position:absolute;background:none;box-shadow:none;padding:8px;font-size:2rem;color:#ffd66b;text-shadow:0 0 16px #ffd66b;animation:float 3s ease-in-out infinite alternate}
+@keyframes float{to{translate:14px -22px;rotate:30deg}}
+#why{min-height:3.2em;max-width:380px;font-size:1.4rem}
+section>button,.row button,.letter,.pic,.deck,#sky,#why:not(:empty){background:linear-gradient(135deg,#ffffff38,#ffffff0f);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border:1px solid #ffffff59;box-shadow:inset 0 1px 0 #ffffff80,0 18px 36px #0007;color:#fff;text-shadow:0 1px 6px #0008}
+#why:not(:empty){border-radius:18px;padding:14px 18px}
+section.on{animation-name:fade}
+@keyframes fade{from{opacity:0}}
+body::after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle at 15% 75%,#8a6bff66,transparent 40%),radial-gradient(circle at 85% 40%,#4fc3ff55,transparent 40%)}
+.dock{position:fixed;left:50%;translate:-50% 0;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;align-items:flex-end;gap:14px;padding:12px 14px 8px;border-radius:32px;background:#ffffff26;-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);border:1px solid #ffffff55;box-shadow:inset 0 1px 0 #ffffff80,0 20px 40px #0008}
+.dock button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:0;background:none;box-shadow:none;border:0;color:#fff;font-size:.85rem;transform-origin:bottom;transition:transform .2s cubic-bezier(.3,1.8,.5,1)}
+.dock i{font-style:normal;font-size:30px;width:58px;height:58px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(160deg,#ffffff,#b9c9ff);box-shadow:0 6px 12px #0006}
+.dock button:hover,.dock button:focus-visible{transform:scale(1.25) translateY(-6px)}
+.dock button:active{transform:scale(1.1)}
+#home{padding-bottom:140px}
+.dock i svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.dock i{background:#ffffff1f;border:1px solid #ffffff55;box-shadow:inset 0 1px 0 #ffffff66}
+.spot{color:#fff;text-decoration:none;font-weight:700;padding:12px 28px;border-radius:99px;background:#ffffff1f;border:1px solid #ffffff66}
+.env{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");height:220px;border-radius:4px;background:var(--grain),linear-gradient(#9c8560,#c4ae86)}
+.env .front{clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:4px;background:var(--grain),linear-gradient(90deg,#e6d7b5,#f3e9d2 50%,#dccaa3)}
+.env .front::before{content:'';position:absolute;inset:0;background:var(--grain),linear-gradient(#f6edd8,#e0cfaa);clip-path:polygon(0 100%,50% 45%,100% 100%)}
+.env .front::after{content:'';position:absolute;inset:0;background:#6b552f40;clip-path:polygon(0 100%,50% 45%,100% 100%,99% 100%,50% 46%,1% 100%)}
+.env .flap{clip-path:none;background:none;height:136px;filter:drop-shadow(0 6px 5px #3a2a1066)}
+.env .flap::before{content:'';position:absolute;inset:0;background:var(--grain),linear-gradient(#e2d1ab,#f5ebd4);clip-path:polygon(0 0,100% 0,54% 94%,50% 100%,46% 94%)}
+.env .flap::after{content:'JS';left:calc(50% - 28px);top:100px;width:56px;height:56px;border-radius:48% 52% 50% 50%/52% 47% 53% 48%;display:grid;place-items:center;font:1.7rem Parisienne,cursive;color:#f6c7c9;text-shadow:0 -1px 1px #4a0710;background:radial-gradient(circle at 36% 30%,#c23a4f,#8e1b30 55%,#5c0c1c);box-shadow:inset 0 0 0 5px #7a1327,inset 0 3px 7px 4px #0006,0 4px 8px #0008}
+.env.open .flap::after{opacity:0}
+.env .peek{border-radius:3px;box-shadow:0 -3px 10px #0004;background:repeating-linear-gradient(#0000 0 15px,#7a6a4a55 16px),#fbf6ea}
+#arena{position:relative;width:min(100%,360px);height:140px;flex:none}
+#hint{color:#f1ddaa;animation:nudge 1s ease-in-out infinite}
+@keyframes nudge{50%{translate:0 -7px}}
+#arena button{background:linear-gradient(135deg,#ffffff38,#ffffff0f);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border:1px solid #ffffff59;box-shadow:inset 0 1px 0 #ffffff80,0 18px 36px #0007;color:#fff;text-shadow:0 1px 6px #0008;white-space:nowrap}
+.letter p{text-align:justify;hyphens:none}
+.letter p.script{text-align:right}
+.slot{font:700 2.3rem 'Cinzel Decorative',Gloock,serif!important;letter-spacing:.02em;color:#f6e3ad!important;text-shadow:0 0 16px #f1ddaa88}
+.env .flap::after{font:700 1.3rem 'Cinzel Decorative',Gloock,serif;letter-spacing:0;color:#fbe7b5}
+#sky{height:460px}
+#sky button{font-size:1.5rem;padding:6px 10px}
+</style>
+</head>
+<body>
+
+<canvas id="night"></canvas><div class="moon"></div>
+<section class="on" id="gate">
+  <div class="slot"></div>
+  <h1 id="ask">Rian, I kept something close to my heart for you</h1>
+  <p>Before you open this, play our song first, then come back to me.</p>
+  <a class="spot" href="https://open.spotify.com/track/6GqMDizZdvEP8ASFTuK4B7" target="_blank" rel="noopener">Play our song</a>
+  <div class="row"><button id="yes">Open</button><button class="alt" id="no">No</button></div>
+  <p id="hint" hidden>↑<br>Press Open, my love</p>
+  <div id="arena"></div>
+</section>
+
+<section id="home">
+  <div class="slot"></div>
+  <p class="script">my love, Rian</p>
+  <h1>Happy 2nd Monthsary!</h1>
+  <p>Two months of you, and already I cannot remember the sky without this color.</p>
+  <nav class="dock"><button data-go="note"><i><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg></i>Letter</button><button data-go="photos"><i><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 16l5-5 5 5 2-2 4 4"/><circle cx="15.5" cy="8.5" r="1.5"/></svg></i>Us</button><button data-go="game"><i><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.3 1.2 6.3L12 17.100l-5.600 3.100 1.200-6.300L3 9.600l6.300-.8z"/></svg></i>Stars</button></nav>
+</section>
+
+<section id="note">
+  <h2>Words I could not keep</h2>
+  <div class="env" id="env" role="button" tabindex="0" aria-label="Open the letter"><div class="peek"></div><div class="front"></div><div class="flap"></div></div>
+  <div class="letter" id="letter">
+    <p>My love,</p>
+    <p>Two months. So small a number on a calendar, and yet my days have quietly learned to begin and end with you.</p>
+    <p>I did not know a heart could feel at rest and restless at once. At rest because you are here, restless because there is still so much of you I long to know.</p>
+    <p>I cannot promise skies without rain. I can promise that when it pours, I will not go looking for shelter anywhere you are not.</p>
+    <p>So let the months come. I am not counting them to see how long we last. I count them because each one is another I was lucky enough to love you.</p>
+    <p class="script">love, Jilean</p>
+  </div>
+  <button class="alt" data-go="home">Back</button>
+</section>
+
+<section id="photos">
+  <h2>Where time stood still</h2>
+  <div class="wall" id="wall"></div>
+  <button class="alt" data-go="home">Back</button>
+</section>
+
+<section id="song">
+  <h2>Our song</h2>
+  <div class="deck"><div class="disc"></div><div class="arm"></div></div>
+  <p>Some songs are heard. This one is felt, somewhere near your name.</p>
+  <p><b>Everything I Want</b><br>beabadoobee</p>
+  <a id="play" class="spot" href="https://open.spotify.com/track/6GqMDizZdvEP8ASFTuK4B7" target="_blank" rel="noopener">Play on Spotify</a>
+  <p id="msg" role="status"></p>
+  <button class="alt" data-go="home">Back</button>
+</section>
+
+<section id="game">
+  <h2>Catch the stars</h2>
+  <p>Twenty eight stars for the twenty eighth, the day that became ours. Catch them one heartbeat at a time.</p>
+  <div id="sky"></div>
+  <p id="why" role="status"></p>
+  <button id="again" hidden>Play again</button>
+  <button class="alt" data-go="home">Back</button>
+</section>
+
+<audio id="audio" src="everything-i-want.mp3" loop preload="none"></audio>
+
+<script>
+const $=s=>document.querySelector(s);
+const cloud='<svg class="cloud" viewBox="0 0 200 150" role="img" aria-label="Happy little cloud holding a heart"><path d="M45 125C5 125 5 70 45 70C45 25 108 10 128 50C170 35 200 70 180 100C185 118 170 125 155 125Z" fill="#fff"/><g fill="#1d2f6f"><circle cx="75" cy="80" r="6"/><circle cx="125" cy="80" r="6"/></g><path d="M88 90q12 12 24 0" fill="none" stroke="#1d2f6f" stroke-width="4" stroke-linecap="round"/><g fill="#ff8fab"><circle cx="58" cy="93" r="8" opacity=".5"/><circle cx="142" cy="93" r="8" opacity=".5"/><path d="M100 140C60 115 82 95 100 110C118 95 140 115 100 140Z"/></g></svg>';
+document.querySelectorAll('.slot').forEach(e=>e.textContent='JS');
+function hearts(){for(let i=0;i<24;i++){const h=document.createElement('span');h.className='heart';h.textContent='♥';h.style.cssText=`left:${Math.random()*95}%;font-size:${14+Math.random()*24}px;animation-delay:${Math.random()}s`;document.body.append(h);setTimeout(()=>h.remove(),5500)}}
+function go(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));scrollTo(0,0)}
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+const asks=['No? Are you sure?','Pretty please?','My heart just skipped, try again.','You can run, but the No button runs faster.','The stars are waiting for your Yes.','You know you want to open it.'];let n=0;
+$('#no').onclick=()=>{const b=$('#no');$('#ask').textContent=asks[n++%asks.length];$('#yes').style.fontSize=1.1+Math.min(n,6)*.25+'rem';$('#yes').style.padding=`${13+Math.min(n,6)*4}px ${28+Math.min(n,6)*10}px`;$('#hint').hidden=false;const z=$('#arena');z.append(b);b.style.position='absolute';b.style.left=Math.random()*(z.clientWidth-b.offsetWidth)+'px';b.style.top=Math.random()*(z.clientHeight-b.offsetHeight)+'px'};
+$('#yes').onclick=()=>{go('home');hearts()};
+/* Put photos here */
+const photos=['','','',''];
+photos.forEach((p,i)=>{const f=document.createElement('div');f.className='pic';f.style.cssText=`--r:${i%2?4:-4}deg;--d:${i*.15}s`;f.innerHTML='<div>'+(p?`<img src="${p}" alt="Us, photo ${i+1}">`:'♥')+'</div>';f.onclick=()=>f.classList.toggle('big');$('#wall').append(f)});
+const openNote=()=>{$('#env').classList.add('open');setTimeout(()=>{$('#env').style.display='none';$('#letter').style.display='block';hearts()},1400)};
+$('#env').onclick=openNote;$('#env').onkeydown=e=>{if(e.key==='Enter')openNote()};
+const a=$('#audio');
+$('#play').onclick=()=>$('#song').classList.add('playing');
+a.onplay=()=>{$('#song').classList.add('playing');$('#play').textContent='Pause'};
+a.onpause=()=>{$('#song').classList.remove('playing');$('#play').textContent='Play'};
+
+const why=['Before you, my nights were only dark. Now they are waiting rooms for your name.','You arrived softly, and something in me that had been holding its breath let go.','Your voice is where my restless thoughts go to sleep.','I keep your laughter the way the shore keeps the shape of every wave.','You never asked me to be whole before you stayed.','Some people are a moment. You are the reason moments matter.','I found a home with no walls, only your presence.','Even your silence speaks to me in a language I want to learn forever.','You are the gentlest thing that ever changed my whole life.','When I am tired of the world, I am never tired of you.','Your eyes hold a sky I would gladly get lost in.','I used to wish on stars. Now I thank them.','You water the parts of me I had given up on.','Distance measures the road, never how close you live in me.','I love the you that shines, and the you that hides when it hurts.','If your heart grows heavy, hand me one end and we will carry it.','You are the pause that makes my life sound like music.','I would choose you on the easy days and fight for you on the hard ones.','Time moves for everyone, yet it lingers when you smile.','You are not my whole sky. You are why I look up.','There is a quiet courage in being loved by you.','I want your ordinary days, your unsaid fears, your sleepy truths.','Every road in my thoughts bends gently toward you.','Love was only a word until it learned to sound like you.','I am still learning how to love you, and I never wish to finish.','Should the years change our faces, let them never change how we reach for each other.','Tomorrow is unwritten, but I keep leaving room for you on every page.','The twenty eighth. An ordinary number to the world, and to me the day my heart learned where to stay.'];
+let got=0;
+function deal(){got=0;$('#sky').textContent='';$('#why').textContent='';$('#again').hidden=true;
+why.forEach((t,i)=>{const b=document.createElement('button');b.textContent='☆';b.setAttribute('aria-label','Star '+(i+1));b.style.cssText=`left:${3+(i%4)*24+Math.random()*4}%;top:${2+Math.floor(i/4)*13.5+Math.random()*3}%;animation-delay:-${Math.random()*3}s`;b.onclick=()=>{b.remove();$('#why').textContent=t;if(++got===why.length){$('#again').hidden=false;$('#why').textContent=t+' And if every star went dark tonight, I would still find my way to you.';hearts()}};$('#sky').append(b)});}
+$('#again').onclick=deal;deal();
+const c=$('#night'),x=c.getContext('2d'),st=Array.from({length:170},()=>[Math.random(),Math.random(),Math.random()*1.5+.3,Math.random()*7]);
+let m=null;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function draw(t){c.width=innerWidth;c.height=innerHeight;for(const[a,b,r,p]of st){x.globalAlpha=.5+.5*Math.sin(t/700+p);x.fillStyle='#fff';x.beginPath();x.arc(a*c.width,b*c.height,r,0,7);x.fill()}
+if(!m&&Math.random()<.008)m={x:Math.random()*c.width,y:Math.random()*c.height*.4,l:1};
+if(m){x.globalAlpha=m.l;const g=x.createLinearGradient(m.x,m.y,m.x-110,m.y-55);g.addColorStop(0,'#fff');g.addColorStop(1,'#fff0');x.strokeStyle=g;x.lineWidth=2;x.beginPath();x.moveTo(m.x,m.y);x.lineTo(m.x-110,m.y-55);x.stroke();m.x+=9;m.y+=4.5;m.l-=.018;if(m.l<=0)m=null}
+if(!calm)requestAnimationFrame(draw)}
+draw(0);
+</script>
+</body>
+</html>
